@@ -1,0 +1,23 @@
+{
+  "project_name": "Psychometric Validation of CD-RISC 10",
+  "study_phase": "AAE3 - External Validity and Norming",
+  "sample_stats": {
+    "n_participants": 245,
+    "instrument": "Connor-Davidson Resilience Scale (10 items)",
+    "mean_score": 25.3,
+    "standard_deviation": 7.37
+  },
+  "validity_evidence": {
+    "convergent_validity": {
+      "swls_correlation": 0.553,
+      "positive_affect_correlation": 0.531
+    },
+    "discriminant_validity": {
+      "negative_affect_correlation": -0.394
+    }
+  },
+  "normative_reference": {
+    "z_score_formula": "(X - 25.3) / 7.37",
+    "percentile_50_raw_score": 25
+  }
+}
